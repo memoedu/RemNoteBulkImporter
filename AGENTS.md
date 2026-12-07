@@ -26,3 +26,7 @@ Independent RemNote SDK plugin and loopback MCP service for source-neutral bulk 
 - Native images use the official Markdown parser upload path and byte-exact managed-file verification in this independent local MCP. Older imported data-URL images remain covered by their original RichText hashes with strict read-only compatibility for omitted undefined geometry or verified automatic natural-size metadata. Keep cloud-sync claims separate from local verification.
 - Poll active jobs through CLI/MCP service memory. Do not read active receipt files with tools that briefly deny Windows delete-sharing.
 - `node consumers/lecture-workflow.mjs prepare|validate|import|feedback|status` is the third, subject-lecture entry. Reuse the entire generic material base; see `consumers/lecture-workflow.md`. Keep source chapters/order, classify only within chapters, use original-page images for every question/answer (one node per field), and preserve handwritten annotations. Reuse the website's actual Topic field contract. A new material form needs a discussed real trial and explicit user-success feedback before applying it to subsequent materials; automatic checks never record acceptance. Fix generic code/prompts and regenerate from original inputs on failure.
+
+## 合并前验证
+
+向 `main` 的改动通过 PR 提交。运行 `npm ci`、`npm test`、`npm run typecheck`、`npm run build` 和 RemNote SDK 的 validate 命令。 仅在当前候选提交的 GitHub Actions 检查 `pr-gate` 成功、没有冲突或有效的变更请求时合并。更新候选提交后重新验证。
